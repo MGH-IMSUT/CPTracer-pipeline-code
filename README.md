@@ -17,6 +17,7 @@ Allele analysis / tree reconstruction	ETE3	3.1.3
 Allele analysis / tree reconstruction	XlsxWriter	3.2.5
 Allele analysis / tree reconstruction	pandas (treeenv)	2.3.1
 Script execution	GNU Bash	3.2.57(1)-release
+R version 4.5.1
 
 
 The original README also lists random 3.10.18. Because random is part of the Python standard library, it is not a separately versioned dependency; Python 3.10.18 is the version used in treeenv. Additional dependencies may be needed for individual scripts; verify their imports before running the full pipeline.
@@ -30,6 +31,7 @@ The CPTracer pipeline was run on the following operating system and Conda/Python
   - base — Python 3.13.5; pandas 2.2.3 (installed on the analysis computer)
 - pandas in treeenv: 2.3.1
 - Shell: GNU Bash 3.2.57(1)-release (arm64-apple-darwin23)
+- R version 4.5.1
 - Other tested operating systems: None reported
 Compatibility with other operating systems or Python versions has not been evaluated.
 Hardware requirements
